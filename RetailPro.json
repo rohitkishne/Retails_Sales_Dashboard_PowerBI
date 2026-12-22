@@ -1,0 +1,11 @@
+{ 
+  "name": "RetailPro", 
+  "dataColors": ["#1F3A5F", "#2E86AB", "#F6AE2D", "#F26419", "#86BBD8", 
+  "#55A630", "#8D99AE", "#C1121F"], 
+  "background": "#FFFFFF", 
+  "foreground": "#1F2937", 
+  "tableAccent": "#1F3A5F", 
+  "good": "#2E7D32", 
+  "neutral": "#F6AE2D", 
+  "bad": "#C62828" 
+}

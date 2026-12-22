@@ -1,0 +1,29 @@
+return_id,order_id,return_reason,return_date
+1,1009,Not as described,2025-02-02
+2,1013,Size issue,2025-02-25
+3,1022,Changed mind,2025-03-31
+4,1030,Damaged product,2025-04-27
+5,1032,Wrong item received,2025-04-30
+6,1051,Not as described,2025-06-25
+7,1052,Size issue,2025-07-11
+8,1058,Changed mind,2025-07-19
+9,1072,Not as described,2025-08-07
+10,1076,Size issue,2025-08-10
+11,1108,Size issue,2025-09-25
+12,1109,Wrong item received,2025-09-24
+13,1119,Damaged product,2025-09-29
+14,1124,Wrong item received,2025-10-17
+15,1134,Not as described,2025-10-24
+16,1136,Size issue,2025-10-29
+17,1142,Changed mind,2025-11-02
+18,1143,Size issue,2025-11-05
+19,1147,Wrong item received,2025-11-15
+20,1158,Damaged product,2025-11-25
+21,1177,Changed mind,2025-12-16
+22,1183,Size issue,2025-12-29
+23,1193,Size issue,2026-01-16
+24,1222,Wrong item received,2026-02-23
+25,1233,Not as described,2026-03-20
+26,1241,Not as described,2026-04-25
+27,1250,Damaged product,2026-05-08
+28,1293,Not as described,2026-09-03
