@@ -1,4 +1,4 @@
-<h1><img src="assets/banner.svg" width="100%" alt="Retail Sales Dashboard (Power BI)"></h1>
+<h1><img src="https://capsule-render.vercel.app/api?type=rect&color=1F3A5F&fontColor=FFFFFF&height=180&text=Retail%20Sales%20Dashboard&fontSize=44&fontAlignY=42&desc=Sales%20%7C%20Products%20%7C%20Customers%20%7C%20Returns%20and%20Payments&descSize=18&descAlignY=72" width="100%" alt="Retail Sales Dashboard (Power BI)"></h1>
 
 <div align="center">
 
@@ -12,25 +12,23 @@ An interactive Power BI report that analyses retail sales, products, customers, 
 
 </div>
 
-## <img src="assets/icons/images.svg" width="24" alt=""> Dashboard Preview
+## <img src="https://api.iconify.design/lucide/images.svg?color=%232E86AB" width="24" alt=""> Dashboard Preview
+
+**[View the full dashboard (PDF)](Retail_Sales_Dashboard.pdf)**
 
 ### Overview
-
-![Overview page](screenshots/overview.png)
+![Overview page](Assets/overview.png)
 
 ### Products
-
-![Products page](screenshots/products.png)
+![Products page](Assets/products.png)
 
 ### Customers
-
-![Customers page](screenshots/customers.png)
+![Customers page](Assets/customers.png)
 
 ### Returns and Payments
+![Returns and Payments page](Assets/returns-payments.png)
 
-![Returns and Payments page](screenshots/returns-payments.png)
-
-## <img src="assets/icons/list-checks.svg" width="24" alt=""> Key Features
+## <img src="https://api.iconify.design/lucide/list-checks.svg?color=%232E86AB" width="24" alt=""> Key Features
 
 - **KPI tracking:** revenue, cost, profit, margin, orders, units sold and average order value
 - **Time intelligence:** MoM, YoY, same-period YoY, MTD, QTD, YTD and rolling 3-month revenue
@@ -40,7 +38,7 @@ An interactive Power BI report that analyses retail sales, products, customers, 
 - **Interactivity:** slicers, page navigation, drill-through, custom tooltip and filter reset button
 - **Security:** row-level security (RLS) roles for category and regional access
 
-## <img src="assets/icons/layout-dashboard.svg" width="24" alt=""> Report Pages
+## <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%232E86AB" width="24" alt=""> Report Pages
 
 | Page | Purpose |
 |---|---|
@@ -51,7 +49,7 @@ An interactive Power BI report that analyses retail sales, products, customers, 
 | Product Details | Drill-through view for a single product |
 | Tooltip (hidden) | Revenue and profit pop-up with a trend line |
 
-## <img src="assets/icons/layers.svg" width="24" alt=""> Tech Stack
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%232E86AB" width="24" alt=""> Tech Stack
 
 | Tool | Use |
 |---|---|
@@ -61,7 +59,7 @@ An interactive Power BI report that analyses retail sales, products, customers, 
 | CSV | Source data |
 | JSON | Custom report theme (`RetailPro.json`) |
 
-## <img src="assets/icons/network.svg" width="24" alt=""> Data Model
+## <img src="https://api.iconify.design/lucide/network.svg?color=%232E86AB" width="24" alt=""> Data Model
 
 ```mermaid
 erDiagram
@@ -76,7 +74,7 @@ erDiagram
 
 `Fact_Returns[order_date]` also has an inactive relationship with `Dim_Date`, activated with `USERELATIONSHIP`. `Dim_Security` is a disconnected table used by RLS.
 
-## <img src="assets/icons/database.svg" width="24" alt=""> Dataset
+## <img src="https://api.iconify.design/lucide/database.svg?color=%232E86AB" width="24" alt=""> Dataset
 
 | File | Records | Description |
 |---|---:|---|
@@ -88,21 +86,32 @@ erDiagram
 | `Master/users.csv` | 120 | Customers |
 | `Master/products.csv` | 20 | Products with price and cost |
 
-## <img src="assets/icons/folder-tree.svg" width="24" alt=""> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%232E86AB" width="24" alt=""> Project Structure
 
 ```text
 Retails_Sales_Dashboard_PowerBI/
-├── assets/                     # Banner and icons
-├── screenshots/                # Report page images
+├── Assets/
+│   ├── customers.png
+│   ├── overview.png
+│   ├── products.png
+│   └── returns-payments.png
 ├── Datasets/
-│   ├── Master/                 # Customers, products, items, payments, returns
-│   └── Orders/                 # One CSV per year, appended automatically
-├── Retail_Sales_Dashboard.pbix # Report and data model
-├── RetailPro.json              # Custom theme
-└── README.md
+│   ├── Master/
+│   │   ├── order_items.csv
+│   │   ├── payments.csv
+│   │   ├── products.csv
+│   │   ├── returns.csv
+│   │   └── users.csv
+│   └── Orders/
+│       ├── orders_2025.csv
+│       └── orders_2026.csv
+├── README.md
+├── RetailPro.json
+├── Retail_Sales_Dashboard.pbix
+└── Retail_Sales_Dashboard.pdf
 ```
 
-## <img src="assets/icons/rocket.svg" width="24" alt=""> Getting Started
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%232E86AB" width="24" alt=""> Getting Started
 
 ### Prerequisites
 
@@ -133,7 +142,7 @@ flowchart LR
 
 To add another year, place a CSV with the same columns in `Datasets/Orders/` and refresh. Extend the `Dim_Date` range if the dates fall outside 2025–2026.
 
-## <img src="assets/icons/shield-check.svg" width="24" alt=""> Row-Level Security
+## <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232E86AB" width="24" alt=""> Row-Level Security
 
 | Role | Access rule |
 |---|---|
@@ -142,7 +151,7 @@ To add another year, place a CSV with the same columns in `Datasets/Orders/` and
 
 **Test in Desktop:** go to **Modeling → View as** and select a role. For Regional Manager, also select **Other user** and enter `manager1@yourdomain.com` (placeholder mapped to Indore, Bhopal and Delhi). Replace the placeholder with real user emails before deployment.
 
-## <img src="assets/icons/calculator.svg" width="24" alt=""> Metric Definitions
+## <img src="https://api.iconify.design/lucide/calculator.svg?color=%232E86AB" width="24" alt=""> Metric Definitions
 
 | Metric | Definition |
 |---|---|
@@ -152,11 +161,11 @@ To add another year, place a CSV with the same columns in `Datasets/Orders/` and
 | Return Rate | Returned orders ÷ (delivered + returned orders) |
 | Customer Segment | High: ≥ 25,000; Mid: ≥ 10,000; Low: > 0; otherwise No Purchase |
 
-## <img src="assets/icons/info.svg" width="24" alt=""> Known Limitations
+## <img src="https://api.iconify.design/lucide/info.svg?color=%232E86AB" width="24" alt=""> Known Limitations
 
 - Data source paths are hard-coded and must be changed after cloning.
 - The Category Manager role filters sales by product, but not the payment and return tables.
 
 ---
 
-<p align="center"><img src="assets/footer.svg" width="100%" alt="Turning retail data into clear decisions. Thank you for exploring this project."></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=1F3A5F&fontColor=FFFFFF&height=130&section=footer&text=Turning%20retail%20data%20into%20clear%20decisions&fontSize=26&fontAlignY=42&desc=Thank%20you%20for%20exploring%20this%20project&descSize=16&descAlignY=72" width="100%" alt="Turning retail data into clear decisions. Thank you for exploring this project."></p>
